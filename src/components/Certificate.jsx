@@ -9,24 +9,6 @@ import business from "../assets/business.jpg";
 const certificates = [
   {
     id: "01",
-    title: "Frontend Development",
-    subtitle: "Bootcamp Trainee",
-    organization: "Zuitt, Philippines",
-    duration: "3 months",
-    image: frontend,
-    alt: "Frontend development bootcamp certificate",
-  },
-  {
-    id: "02",
-    title: "Backend Development",
-    subtitle: "Bootcamp Trainee",
-    organization: "Zuitt, Philippines",
-    duration: "3 months",
-    image: backend,
-    alt: "Backend development bootcamp certificate",
-  },
-  {
-    id: "03",
     title: "Full Stack Development",
     subtitle: "Bootcamp Completion",
     organization: "Zuitt, Philippines",
@@ -35,7 +17,7 @@ const certificates = [
     alt: "Full stack development certificate",
   },
   {
-    id: "04",
+    id: "02",
     title: "Networking",
     subtitle: "Networking Course",
     organization: "Technical Learning",
@@ -44,7 +26,7 @@ const certificates = [
     alt: "Networking course certificate",
   },
   {
-    id: "05",
+    id: "03",
     title: "Business Bootcamp",
     subtitle: "Professional Development",
     organization: "Business",
