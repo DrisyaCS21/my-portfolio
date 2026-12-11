@@ -105,6 +105,29 @@ const Projects = () => {
       "Class Booking"
     ]
   },
+  {
+    id: 5,
+    title: "RAG chatbot with LangChain",
+    description:
+      "A chatbot application that utilizes LangChain to provide real-time responses based on a specific knowledge base. It can answer questions, provide information, and assist users with various tasks.",
+    technologies: [
+      "React",
+      "Tailwind CSS",
+      "JavaScript",
+      "WhatsApp API"
+    ],
+    github: "https://github.com/DrisyaCS21/gym-website",
+    live: "https://pinnacel-fitness.vercel.app",
+    icon: "🏋️",
+    featured: false,
+    category: "frontend",
+    highlights: [
+      "Trainer Profiles",
+      "Membership Plans",
+      "WhatsApp Integration",
+      "Class Booking"
+    ]
+  },
 ];
 
   const filters = [
