@@ -33,9 +33,32 @@ const Projects = () => {
       "Real-time Updates",
       "Order Management"
     ]
-  },  
+  },
   {
     id: 2,
+    title: "RAG chatbot with LangChain",
+    description:
+      "A chatbot application that utilizes LangChain to provide real-time responses based on a specific knowledge base. It can answer questions, provide information, and assist users with various tasks.",
+    technologies: [
+      "React",
+      "Tailwind CSS",
+      "JavaScript",
+      "WhatsApp API"
+    ],
+    github: "https://github.com/DrisyaCS21/Drisya_can_rag",
+    live: "https://drisyagiri.com.np",
+    icon: "🏋️",
+    featured: false,
+    category: "frontend",
+    highlights: [
+      "Trainer Profiles",
+      "Membership Plans",
+      "WhatsApp Integration",
+      "Class Booking"
+    ]
+  },  
+  {
+    id: 3,
     title: "QR Restaurant Menu Generator",
     description:
       "A versatile QR code generator application that creates customizable QR codes for URLs, text, contact information, and WiFi credentials. Includes download options and history tracking.",
@@ -59,7 +82,7 @@ const Projects = () => {
     ]
   },
   {
-    id: 3,
+    id: 4,
     title: "Stack-Food E-commerce",
     description:
       "A comprehensive restaurant management system with admin panel for menu management, order tracking, and sales analytics. Features multilingual support and real-time order status updates.",
@@ -70,7 +93,7 @@ const Projects = () => {
       "Chart.js",
       "i18next"
     ],
-    github: null,
+    github: "https://github.com/DrisyaCS21/StackFood-Admin-panel",
     live: "https://stack-food-admin-panel-qusa.vercel.app",
     icon: "🍽️",
     featured: false,
@@ -83,33 +106,10 @@ const Projects = () => {
     ]
   },
   {
-    id: 4,
+    id: 5,
     title: "Gym Business Website",
     description:
       "A fitness center website showcasing gym facilities, membership plans, and trainer profiles. Features integrated appointment booking and direct communication with trainers.",
-    technologies: [
-      "React",
-      "Tailwind CSS",
-      "JavaScript",
-      "WhatsApp API"
-    ],
-    github: "https://github.com/DrisyaCS21/gym-website",
-    live: "https://pinnacel-fitness.vercel.app",
-    icon: "🏋️",
-    featured: false,
-    category: "frontend",
-    highlights: [
-      "Trainer Profiles",
-      "Membership Plans",
-      "WhatsApp Integration",
-      "Class Booking"
-    ]
-  },
-  {
-    id: 5,
-    title: "RAG chatbot with LangChain",
-    description:
-      "A chatbot application that utilizes LangChain to provide real-time responses based on a specific knowledge base. It can answer questions, provide information, and assist users with various tasks.",
     technologies: [
       "React",
       "Tailwind CSS",
