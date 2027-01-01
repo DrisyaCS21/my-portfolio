@@ -6,7 +6,55 @@ import "./Fireworks.css";
 export default function Fireworks() {
   const containerRef = useRef(null);
   const engineRef = useRef(null);
+  const launchSoundRef = useRef(null);
+  const explosionSoundRef = useRef(null);
+  const soundTimerRef = useRef(null);
   const [active, setActive] = useState(false);
+
+
+  useEffect(() => {
+    const launch = new Audio("/sounds/firework-launch.mp3");
+    const explosion = new Audio("/sounds/firework-explosion.mp3");
+
+    launch.volume = 0.4;
+    explosion.volume = 0.35;
+    explosion.loop = true;
+
+    launchSoundRef.current = launch;
+    explosionSoundRef.current = explosion;
+
+    return () => {
+        clearTimeout(soundTimerRef.current);
+        launch.pause();
+        explosion.pause();
+    };
+    }, []);
+
+    const toggleFireworks = () => {
+  if (!active) {
+    // Play launch sound
+    launchSoundRef.current.currentTime = 0;
+    launchSoundRef.current.play().catch(console.error);
+
+    // Start explosion sounds shortly after launch
+    soundTimerRef.current = setTimeout(() => {
+      explosionSoundRef.current.play().catch(console.error);
+    }, 900);
+
+    setActive(true);
+  } else {
+    // Stop sounds
+    clearTimeout(soundTimerRef.current);
+
+    launchSoundRef.current.pause();
+    explosionSoundRef.current.pause();
+
+    launchSoundRef.current.currentTime = 0;
+    explosionSoundRef.current.currentTime = 0;
+
+    setActive(false);
+  }
+};
 
   useEffect(() => {
     if (!active || !containerRef.current) return;
@@ -96,7 +144,7 @@ export default function Fireworks() {
 
       <button
         className="new-year-button"
-        onClick={() => setActive(prev => !prev)}
+        onClick={toggleFireworks}
       >
         <span>Happy</span>
         <span>New Year</span>
