@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
@@ -9,6 +9,7 @@ import About from './components/About';
 import Contact from './components/Contact';
 import Terminal from './components/Terminal';
 import Certificate from './components/Certificate';
+import Fireworks from './components/Fireworks';
 
 const App = () => {
   return (
@@ -25,7 +26,11 @@ const App = () => {
         <Route path="/contact" element={<Contact />} />
         <Route path="/terminal" element={<Terminal />} />
         <Route path="/certificate" element={<Certificate />} />
+      
+      <Route path="*" element={<Navigate to="/" />} />
+        
       </Routes>
+      <Fireworks />
     </Router>
   );
 };
